@@ -1,0 +1,7 @@
+hypothesis,exposure_outcome,test,statistic,ci95,p,effect_size,n
+H1a,exposed (yes/no) → ADH,Fisher (Haldane OR),OR = 27.4,"[1.4, 539.9]",0.006,—,30
+H1a,exposed (yes/no) → LATE,Mann–Whitney,U = 165.0,—,0.004,r = 0.47,30
+H1b,HIGH → LATE,Spearman (cluster bootstrap),ρ = -0.39,"[-0.61, -0.03]",0.154,—,15
+H1b,HIGH → ADH,Mann–Whitney,U = 17.5,—,0.228,r = -0.38,15
+H2,LEAD → LATE,Spearman (cluster bootstrap),ρ = -0.03,"[-0.51, 0.48]",0.918,—,15
+H2,LEAD → ADH,Mann–Whitney,U = 25.0,—,0.779,r = -0.11,15

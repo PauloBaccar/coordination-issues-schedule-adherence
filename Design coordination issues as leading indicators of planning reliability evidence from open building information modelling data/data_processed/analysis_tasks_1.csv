@@ -1,0 +1,31 @@
+TaskID,TaskName,start,n_obs,n_late,LATE,ADH,subcontractor,ISS,HIGH,REC,t_last,t_start,LEAD
+ST00510,Lijmwerk kalkzandsteen elementen,2015-06-19,19,2,0.105263158,0,Xella,2,0,0,2015-03-20,2015-06-19,91
+ST00550,Opstellen,2015-06-24,13,0,0,1,none,,,,,,
+ST00580,Leggen breedplaat incl. Veiligheid,2015-06-29,13,0,0,1,Geelen,12,6,1,2015-04-14,2015-06-29,76
+ST00620,Randkist,2015-07-01,13,0,0,1,none,,,,,,
+ST00680,Installateurs,2015-07-01,13,0,0,1,none,,,,,,
+ST00710,Wapening,2015-07-07,13,0,0,1,none,,,,,,
+ST00750,Stort,2015-07-09,13,0,0,1,none,,,,,,
+ST00790,Staalconstuctie dak,2015-07-13,47,0,0,1,staalconstructie,9,6,0,2015-03-27,2015-07-13,108
+ST00800,Stelwerk /lijmwerk lift,2015-07-15,7,0,0,1,Xella,2,0,0,2015-03-20,2015-06-19,91
+ST00820,Prefab trappen en bordes 2e verd.,2015-07-13,5,0,0,1,Multicom,12,5,1,2015-04-10,2015-07-13,94
+ST00840,Opstellen,2015-07-16,9,0,0,1,none,,,,,,
+ST00850,Leggen breedplaat incl. Veiligheid,2015-07-20,9,0,0,1,Geelen,12,6,1,2015-04-14,2015-06-29,76
+ST00870,Randkist,2015-07-22,9,0,0,1,none,,,,,,
+ST00880,Installateurs,2015-07-22,9,0,0,1,none,,,,,,
+ST00890,Wapening,2015-08-18,9,0,0,1,none,,,,,,
+ST00910,Stort,2015-08-20,9,0,0,1,none,,,,,,
+ST00940,Stelwerk buitengevel,2015-06-16,165,0,0,1,none,,,,,,
+ST00970,Plaatsen kozijnen,2015-06-18,176,7,0.039772727,0,Linden,5,0,1,2015-05-18,2015-06-18,31
+ST00980,Plaatsen kozijnen,2015-07-06,171,50,0.292397661,0,Linden,5,0,1,2015-05-18,2015-06-18,31
+ST00990,Plaatsen kozijnen,2015-07-20,14,0,0,1,Linden,5,0,1,2015-05-18,2015-06-18,31
+ST01000,Prefab betonband,2015-08-17,84,10,0.119047619,0,Multicom,12,5,1,2015-04-10,2015-07-13,94
+ST01050,Metselwerk,2015-06-25,280,0,0,1,Jordahl,3,3,0,2015-04-20,2015-06-25,66
+ST01060,Metselwerk,2015-07-09,527,60,0.113851992,0,Jordahl,3,3,0,2015-04-20,2015-06-25,66
+ST01070,Metselwerk,2015-07-22,199,13,0.065326633,0,Jordahl,3,3,0,2015-04-20,2015-06-25,66
+ST01120,Plaatsen scharnierkap incl. goot en platte daken,2015-07-16,85,0,0,1,Willemsen,18,6,2,2015-06-17,2015-07-16,29
+ST01130,Plaatsen scharnierkap incl. goot en platte daken,2015-08-28,313,2,0.006389776,0,Willemsen,18,6,2,2015-06-17,2015-07-16,29
+ST01150,Zinken bekleding dakkapelen,2015-08-28,80,0,0,1,none,,,,,,
+ST01170,Dakramen,2015-08-28,85,0,0,1,none,,,,,,
+ST01200,Dakbedekking platte daken,2015-08-28,38,0,0,1,none,,,,,,
+ST01220,Dakpannen,2015-09-04,30,0,0,1,none,,,,,,

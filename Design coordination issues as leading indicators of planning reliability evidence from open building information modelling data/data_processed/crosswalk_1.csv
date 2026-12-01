@@ -1,0 +1,72 @@
+TaskID,TaskName,Nl-sfb,subcontractor,justification
+ST00560,Leggen breedplaat incl. Veiligheid,2320_vloeren - constructief,Geelen,
+ST00570,Leggen breedplaat incl. Veiligheid,2320_vloeren - constructief,Geelen,
+ST00580,Leggen breedplaat incl. Veiligheid,2320_vloeren - constructief,Geelen,
+ST00850,Leggen breedplaat incl. Veiligheid,2320_vloeren - constructief,Geelen,
+ST01050,Metselwerk,2110_buitenwanden - niet constructief; 2110_buitenwanden - niet constructief HOOG; 2110_buitenwanden - niet constructief LAAG; 4110_buitenwandafwerkingen,Jordahl,Instalação de elementos da fachada.
+ST01060,Metselwerk,4110_buitenwandafwerkingen_spekbanden_waterslagen_afdekkers; 4710_dakafwerkingen - afwerkingen; 2110_buitenwanden - niet constructief; 2110_buitenwanden - niet constructief LAAG; 2110_buitenwanden - niet constructief HOOG; 4110_buitenwandafwerkingen; 2810_hoofddraagconstructies - liggers_staal; 3120_buitenwandopeningen - _lateien; 5700_luchtbehandeling,Jordahl,Instalação de elementos da fachada.
+ST01070,Metselwerk,2110_buitenwanden - niet constructief LAAG; 2110_buitenwanden - niet constructief; 4110_buitenwandafwerkingen,Jordahl,Instalação de elementos da fachada.
+ST00970,Plaatsen kozijnen,4110_buitenwandafwerkingen; 3130_buitenwandopeningen - gevuld met deuren; 3230_binnenwandopeningen - gevuld met deuren; 3120_buitenwandopeningen - gevuld met ramen; 2210_binnenwanden - niet constructief; 3120_buitenwandopeningen_stelkozijnen,Linden,
+ST00980,Plaatsen kozijnen,3120_buitenwandopeningen - gevuld met ramen; 3120_buitenwandopeningen_stelkozijnen,Linden,
+ST00990,Plaatsen kozijnen,3120_buitenwandopeningen - gevuld met ramen,Linden,
+ST00430,Prefab trappen en bordes,2810_hoofddraagconstructies - liggers_staal; 2410_trappen en hellingen - trappen; 3410_balustrades en leuningen - balustrades,Multicom,
+ST00440,Prefab trappen en bordes,2810_hoofddraagconstructies - liggers_staal; 2410_trappen en hellingen - trappen,Multicom,
+ST00820,Prefab trappen en bordes 2e verd.,2810_hoofddraagconstructies - liggers_staal; 2410_trappen en hellingen - trappen,Multicom,
+ST01000,Prefab betonband,4110_buitenwandafwerkingen_spekbanden_waterslagen_afdekkers; 4710_dakafwerkingen - afwerkingen,Multicom,
+ST00060,Stellen bruggetjes,1320_vloeren op grondslag - constructief,none,Tarefa não instala produto de nenhum subempreiteiro checado.
+ST00070,Nuts invoeren,1320_vloeren op grondslag - constructief,none,Tarefa não instala produto de nenhum subempreiteiro checado.
+ST00080,Werkvloer liftput,1320_vloeren op grondslag - constructief,none,Tarefa não instala produto de nenhum subempreiteiro checado.
+ST00090,Wapening liftvloer,1320_vloeren op grondslag - constructief,none,Tarefa não instala produto de nenhum subempreiteiro checado.
+ST00100,Bekisten liftvloer,1320_vloeren op grondslag - constructief,none,Tarefa não instala produto de nenhum subempreiteiro checado.
+ST00110,Stort liftvloer,1320_vloeren op grondslag - constructief,none,Tarefa não instala produto de nenhum subempreiteiro checado.
+ST00130,Bekisten liftwanden,2220_binnenwanden - constructief; 1610_funderingsconstructies - voeten en balken,none,Tarefa executada pela construtora em torno de blocos de sílico-calcário.
+ST00140,Wapening liftwanden,2220_binnenwanden - constructief; 1610_funderingsconstructies - voeten en balken,none,Tarefa executada pela construtora em torno de blocos de sílico-calcário.
+ST00150,Stort liftwanden,2220_binnenwanden - constructief; 1610_funderingsconstructies - voeten en balken,none,Tarefa executada pela construtora em torno de blocos de sílico-calcário.
+ST00200,Stellen funderingkist incl. poeren,1610_funderingsconstructies - voeten en balken,none,Tarefa não instala produto de nenhum subempreiteiro checado.
+ST00210,Wapening,1610_funderingsconstructies - voeten en balken,none,Tarefa não instala produto de nenhum subempreiteiro checado.
+ST00230,Stort,1610_funderingsconstructies - voeten en balken,none,Tarefa não instala produto de nenhum subempreiteiro checado.
+ST00250,Opstorten fundering,1610_funderingsconstructies - voeten en balken,none,Tarefa não instala produto de nenhum subempreiteiro checado.
+ST00310,Stelwerk metselwerk onder peil,2110_buitenwanden - niet constructief,none,Tarefa executada pela construtora em torno de blocos de sílico-calcário.
+ST00320,Metselwerk onderpeil (buitenblad),2110_buitenwanden - niet constructief,none,Tarefa executada pela construtora em torno de blocos de sílico-calcário.
+ST00370,Afstorten kanaalplaat,4320_vloerafwerkingen - niet verhoogd_dekvloer; 4320_vloerafwerkingen - niet verhoogd_vloertegelwerk; 2320_vloeren - constructief,none,Tarefa executada pela construtora em torno de lajes alveolares.
+ST00540,Opstellen,2320_vloeren - constructief,none,Tarefa executada pela construtora em torno de pré-laje de concreto.
+ST00550,Opstellen,2320_vloeren - constructief,none,Tarefa executada pela construtora em torno de pré-laje de concreto.
+ST00600,Randkist,2320_vloeren - constructief,none,Tarefa executada pela construtora em torno de pré-laje de concreto.
+ST00610,Randkist,2320_vloeren - constructief,none,Tarefa executada pela construtora em torno de pré-laje de concreto.
+ST00620,Randkist,2320_vloeren - constructief,none,Tarefa executada pela construtora em torno de pré-laje de concreto.
+ST00660,Installateurs,2320_vloeren - constructief,none,Tarefa executada pela construtora em torno de pré-laje de concreto.
+ST00670,Installateurs,2320_vloeren - constructief,none,Tarefa executada pela construtora em torno de pré-laje de concreto.
+ST00680,Installateurs,2320_vloeren - constructief,none,Tarefa executada pela construtora em torno de pré-laje de concreto.
+ST00690,Wapening,2320_vloeren - constructief,none,Tarefa executada pela construtora em torno de pré-laje de concreto.
+ST00700,Wapening,2320_vloeren - constructief,none,Tarefa executada pela construtora em torno de pré-laje de concreto.
+ST00710,Wapening,2320_vloeren - constructief,none,Tarefa executada pela construtora em torno de pré-laje de concreto.
+ST00730,Stort,2320_vloeren - constructief,none,Tarefa executada pela construtora em torno de pré-laje de concreto.
+ST00740,Stort,4320_vloerafwerkingen - niet verhoogd_dekvloer; 2320_vloeren - constructief,none,Tarefa executada pela construtora em torno de pré-laje de concreto.
+ST00750,Stort,2320_vloeren - constructief,none,Tarefa executada pela construtora em torno de pré-laje de concreto.
+ST00840,Opstellen,2320_vloeren - constructief,none,Tarefa executada pela construtora em torno de pré-laje de concreto.
+ST00870,Randkist,2320_vloeren - constructief,none,Tarefa executada pela construtora em torno de pré-laje de concreto.
+ST00880,Installateurs,2320_vloeren - constructief,none,Tarefa executada pela construtora em torno de pré-laje de concreto.
+ST00890,Wapening,2320_vloeren - constructief,none,Tarefa executada pela construtora em torno de pré-laje de concreto.
+ST00910,Stort,2320_vloeren - constructief,none,Tarefa executada pela construtora em torno de pré-laje de concreto.
+ST00940,Stelwerk buitengevel,2110_buitenwanden - niet constructief; 2110_buitenwanden - niet constructief HOOG; 2110_buitenwanden - niet constructief LAAG,none,Tarefa não instala produto de nenhum subempreiteiro checado.
+ST01150,Zinken bekleding dakkapelen,2710_daken - niet constructief_plat_dak; 4720_dakafwerkingen - bekledingen; 4110_buitenwandafwerkingen; 2710_daken - niet constructief,none,Tarefa executada pela construtora em torno de produto de subempreiteiro.
+ST01160,Zinken bekleding dakkapelen,2710_daken - niet constructief; 4110_buitenwandafwerkingen; 4710_dakafwerkingen - afwerkingen; 4720_dakafwerkingen - bekledingen,none,Tarefa executada pela construtora em torno de produto de subempreiteiro.
+ST01170,Dakramen,2710_daken - niet constructief_plat_dak; 4720_dakafwerkingen - bekledingen; 3720_dakopeningen - gevuld; 4110_buitenwandafwerkingen; 2710_daken - niet constructief,none,Tarefa não instala produto de nenhum subempreiteiro checado.
+ST01200,Dakbedekking platte daken,4110_buitenwandafwerkingen_spekbanden_waterslagen_afdekkers; 4720_dakafwerkingen - bekledingen; 2310_vloeren - niet constructief,none,Tarefa executada pela construtora em torno de produto de subempreiteiro.
+ST01210,Dakbedekking platte daken,4720_dakafwerkingen - bekledingen; 3720_dakopeningen - gevuld; 2320_vloeren - constructief; 2120_buitenwanden - constructief,none,Tarefa executada pela construtora em torno de produto de subempreiteiro.
+ST01220,Dakpannen,4110_buitenwandafwerkingen_spekbanden_waterslagen_afdekkers; 4720_dakafwerkingen - bekledingen,none,Tarefa executada pela construtora em torno de produto de subempreiteiro.
+ST01230,Dakpannen,4720_dakafwerkingen - bekledingen,none,Tarefa executada pela construtora em torno de produto de subempreiteiro.
+ST01250,Zink goot,4720_dakafwerkingen - bekledingen; 4710_dakafwerkingen - afwerkingen,none,Tarefa não instala produto de nenhum subempreiteiro checado.
+ST00420,Plaatsen stalen kolommen,2810_hoofddraagconstructies - liggers_staal,staalconstructie,
+ST00630,Stalen balken,2810_hoofddraagconstructies - liggers_staal; 2320_vloeren - constructief,staalconstructie,
+ST00790,Staalconstuctie dak,2810_hoofddraagconstructies - liggers_staal,staalconstructie,
+ST00350,Kanaalplaatvloer leggen (lev. week 16),2320_vloeren - constructief,Waardo,
+ST01120,Plaatsen scharnierkap incl. goot en platte daken,4710_dakafwerkingen - afwerkingen; 4720_dakafwerkingen - bekledingen; 2810_hoofddraagconstructies - liggers_staal; 2710_daken - niet constructief_sporenkap; 2710_daken - niet constructief,Willemsen,
+ST01130,Plaatsen scharnierkap incl. goot en platte daken,2810_hoofddraagconstructies - liggers_beton; 4710_dakafwerkingen - afwerkingen; 2710_daken - niet constructief_plat_dak; 4720_dakafwerkingen - bekledingen; 4110_buitenwandafwerkingen; 4510_plafondafwerkingen - verlaagd; 2710_daken - niet constructief_sporenkap; 2310_vloeren - niet constructief; 3720_dakopeningen - gevuld,Willemsen,
+ST00460,Stelwerk kalkzandsteen,2120_buitenwanden - constructief,Xella,
+ST00470,Stelwerk kalkzandsteen,2120_buitenwanden - constructief; 2220_binnenwanden - constructief,Xella,
+ST00480,Stelwerk kalkzandsteen,2120_buitenwanden - constructief; 2220_binnenwanden - constructief,Xella,
+ST00490,Lijmwerk kalkzandsteen elementen,2120_buitenwanden - constructief,Xella,
+ST00500,Lijmwerk kalkzandsteen elementen,2120_buitenwanden - constructief; 2220_binnenwanden - constructief,Xella,
+ST00510,Lijmwerk kalkzandsteen elementen,2120_buitenwanden - constructief; 2220_binnenwanden - constructief; 4720_dakafwerkingen - bekledingen,Xella,
+ST00800,Stelwerk /lijmwerk lift,2120_buitenwanden - constructief; 2220_binnenwanden - constructief,Xella,
